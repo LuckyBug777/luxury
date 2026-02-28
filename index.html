@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VQUINT — Timeless Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">VQUINT</div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <a href="#">
+                    <span class="logo-v">V</span><span class="logo-rest">QUINT</span>
+                </a>
+            </div>
+
+            <div class="nav-links" id="navLinks">
+                <ul>
+                    <li><a href="#collections" data-text="Collections">Collections</a></li>
+                    <li><a href="#heritage" data-text="Heritage">Heritage</a></li>
+                    <li><a href="#atelier" data-text="Atelier">Atelier</a></li>
+                    <li><a href="#journal" data-text="Journal">Journal</a></li>
+                    <li><a href="#contact" data-text="Contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-right">
+                <button class="nav-icon search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="11" cy="11" r="7"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </button>
+
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-bg"></div>
+        <div class="mobile-menu-content">
+            <ul class="mobile-menu-links">
+                <li><a href="#collections"><span class="menu-number">01</span><span class="menu-text">Collections</span></a></li>
+                <li><a href="#heritage"><span class="menu-number">02</span><span class="menu-text">Heritage</span></a></li>
+                <li><a href="#atelier"><span class="menu-number">03</span><span class="menu-text">Atelier</span></a></li>
+                <li><a href="#journal"><span class="menu-number">04</span><span class="menu-text">Journal</span></a></li>
+                <li><a href="#contact"><span class="menu-number">05</span><span class="menu-text">Contact</span></a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <div class="mobile-menu-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+                <p class="mobile-menu-tagline">Defining Modern Luxury</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-video-container">
+            <!-- Video background placeholder with elegant gradient animation -->
+            <div class="hero-video-placeholder"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-line"></span>
+                <span class="badge-text">Established MMXV</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line"><span class="hero-word">The Art of</span></span>
+                <span class="hero-title-line"><span class="hero-word">Refined</span></span>
+                <span class="hero-title-line"><span class="hero-word accent">Elegance</span></span>
+            </h1>
+            <p class="hero-subtitle">Where timeless craftsmanship meets contemporary vision</p>
+            <a href="#collections" class="hero-cta">
+                <span class="cta-text">Discover the Collection</span>
+                <span class="cta-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll</span>
+        </div>
+
+        <div class="hero-side-text">
+            <span>VQUINT.COM — Luxury Redefined</span>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Exquisite Craftsmanship</span>
+                <span class="marquee-dot">◆</span>
+                <span>Timeless Design</span>
+                <span class="marquee-dot">◆</span>
+                <span>Unparalleled Quality</span>
+                <span class="marquee-dot">◆</span>
+                <span>Modern Heritage</span>
+                <span class="marquee-dot">◆</span>
+                <span>Exclusive Collections</span>
+                <span class="marquee-dot">◆</span>
+                <span>Exquisite Craftsmanship</span>
+                <span class="marquee-dot">◆</span>
+                <span>Timeless Design</span>
+                <span class="marquee-dot">◆</span>
+                <span>Unparalleled Quality</span>
+                <span class="marquee-dot">◆</span>
+                <span>Modern Heritage</span>
+                <span class="marquee-dot">◆</span>
+                <span>Exclusive Collections</span>
+                <span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Collections Section -->
+    <section class="section collections" id="collections">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">01 — Our Collections</span>
+                <h2 class="section-title">Curated<br><em>Masterpieces</em></h2>
+                <div class="section-divider"><span></span></div>
+            </div>
+
+            <div class="collections-grid">
+                <div class="collection-card reveal" data-delay="0">
+                    <div class="card-image">
+                        <div class="card-image-placeholder" style="background: linear-gradient(145deg, #2a2520 0%, #1a1612 50%, #3d3328 100%);">
+                            <div class="card-image-text">I</div>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-explore">Explore →</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Haute Couture</span>
+                        <h3 class="card-title">The Sovereign<br>Collection</h3>
+                        <p class="card-desc">An ode to regal sophistication — handcrafted pieces that transcend the ordinary.</p>
+                    </div>
+                </div>
+
+                <div class="collection-card reveal" data-delay="200">
+                    <div class="card-image">
+                        <div class="card-image-placeholder" style="background: linear-gradient(145deg, #1e1b18 0%, #2d2822 50%, #1a1714 100%);">
+                            <div class="card-image-text">II</div>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-explore">Explore →</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Accessories</span>
+                        <h3 class="card-title">Gilded<br>Essentials</h3>
+                        <p class="card-desc">Refined accessories that elevate every moment into an experience of luxury.</p>
+                    </div>
+                </div>
+
+                <div class="collection-card reveal" data-delay="400">
+                    <div class="card-image">
+                        <div class="card-image-placeholder" style="background: linear-gradient(145deg, #252220 0%, #1c1916 50%, #332e28 100%);">
+                            <div class="card-image-text">III</div>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-explore">Explore →</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Limited Edition</span>
+                        <h3 class="card-title">Nocturne<br>Series</h3>
+                        <p class="card-desc">A limited series inspired by the quiet grandeur of midnight elegance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage Section -->
+    <section class="section heritage" id="heritage">
+        <div class="container">
+            <div class="heritage-layout">
+                <div class="heritage-left reveal">
+                    <span class="section-label">02 — Our Heritage</span>
+                    <h2 class="section-title">A Legacy<br>of <em>Excellence</em></h2>
+                    <div class="section-divider"><span></span></div>
+                    <p class="heritage-text">
+                        Since our founding, VQUINT has embodied the pursuit of perfection. 
+                        Each creation is a testament to generations of artisanal mastery, 
+                        where every stitch, every curve, every detail speaks to an unwavering 
+                        commitment to beauty.
+                    </p>
+                    <p class="heritage-text">
+                        Our atelier stands at the intersection of tradition and innovation — 
+                        where time-honored techniques meet contemporary vision, crafting 
+                        pieces that are destined to become tomorrow's heirlooms.
+                    </p>
+                    <div class="heritage-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="47">0</span>
+                            <span class="stat-label">Master Artisans</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="12">0</span>
+                            <span class="stat-label">Global Ateliers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="1">0</span>
+                            <span class="stat-label">Singular Vision</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="heritage-right reveal" data-delay="300">
+                    <div class="heritage-image">
+                        <div class="heritage-image-placeholder">
+                            <div class="heritage-image-inner">
+                                <span class="heritage-roman">EST.</span>
+                                <span class="heritage-year">MMXV</span>
+                            </div>
+                        </div>
+                        <div class="heritage-image-frame"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Quote Section -->
+    <section class="section quote-section">
+        <div class="quote-bg"></div>
+        <div class="quote-overlay"></div>
+        <div class="container">
+            <div class="quote-content reveal">
+                <div class="quote-mark">"</div>
+                <blockquote class="quote-text">
+                    Luxury is not about price. It is about the <em>emotion</em> it evokes, 
+                    the <em>story</em> it tells, and the <em>legacy</em> it leaves behind.
+                </blockquote>
+                <div class="quote-author">
+                    <span class="author-line"></span>
+                    <span class="author-name">The VQUINT Philosophy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atelier Section -->
+    <section class="section atelier" id="atelier">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">03 — The Atelier</span>
+                <h2 class="section-title">Where Vision<br>Becomes <em>Reality</em></h2>
+                <div class="section-divider"><span></span></div>
+            </div>
+
+            <div class="atelier-grid">
+                <div class="atelier-item reveal" data-delay="0">
+                    <div class="atelier-item-image">
+                        <div class="atelier-placeholder" style="background: linear-gradient(135deg, #1e1c1a 0%, #2a2622 100%);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="atelier-item-title">Design</h4>
+                    <p class="atelier-item-desc">Every piece begins with a vision — sketched by hand, refined through passion.</p>
+                </div>
+
+                <div class="atelier-item reveal" data-delay="150">
+                    <div class="atelier-item-image">
+                        <div class="atelier-placeholder" style="background: linear-gradient(135deg, #222018 0%, #2e2a24 100%);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4">
+                                <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="atelier-item-title">Craftsmanship</h4>
+                    <p class="atelier-item-desc">Master artisans bring each creation to life with decades of expertise.</p>
+                </div>
+
+                <div class="atelier-item reveal" data-delay="300">
+                    <div class="atelier-item-image">
+                        <div class="atelier-placeholder" style="background: linear-gradient(135deg, #1a1816 0%, #262220 100%);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4">
+                                <path d="M6 3v18M18 3v18M6 12h12M6 7h12M6 17h12"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="atelier-item-title">Materials</h4>
+                    <p class="atelier-item-desc">Only the world's finest materials meet our exacting standards.</p>
+                </div>
+
+                <div class="atelier-item reveal" data-delay="450">
+                    <div class="atelier-item-image">
+                        <div class="atelier-placeholder" style="background: linear-gradient(135deg, #201e1a 0%, #2c2824 100%);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="atelier-item-title">Perfection</h4>
+                    <p class="atelier-item-desc">Each piece undergoes rigorous quality assurance before it bears our name.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journal Section -->
+    <section class="section journal" id="journal">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">04 — The Journal</span>
+                <h2 class="section-title">Stories of<br><em>Distinction</em></h2>
+                <div class="section-divider"><span></span></div>
+            </div>
+
+            <div class="journal-grid">
+                <article class="journal-card reveal" data-delay="0">
+                    <div class="journal-image">
+                        <div class="journal-placeholder" style="background: linear-gradient(160deg, #1e1b18 0%, #2a2520 60%, #1a1714 100%);">
+                            <span>Editorial</span>
+                        </div>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">February 2026</span>
+                        <h3 class="journal-title">The Renaissance of Artisanal Luxury</h3>
+                        <a href="#" class="journal-link">Read More <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="journal-card reveal" data-delay="200">
+                    <div class="journal-image">
+                        <div class="journal-placeholder" style="background: linear-gradient(160deg, #222018 0%, #2e2a22 60%, #1c1a16 100%);">
+                            <span>Behind the Scenes</span>
+                        </div>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">January 2026</span>
+                        <h3 class="journal-title">Inside Our Florentine Atelier</h3>
+                        <a href="#" class="journal-link">Read More <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="journal-card reveal" data-delay="400">
+                    <div class="journal-image">
+                        <div class="journal-placeholder" style="background: linear-gradient(160deg, #252220 0%, #302c26 60%, #1e1c18 100%);">
+                            <span>Interview</span>
+                        </div>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">December 2025</span>
+                        <h3 class="journal-title">A Conversation with Our Creative Director</h3>
+                        <a href="#" class="journal-link">Read More <span>→</span></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Newsletter Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-layout reveal">
+                <div class="contact-left">
+                    <span class="section-label">05 — Stay Connected</span>
+                    <h2 class="section-title">Join the<br><em>Inner Circle</em></h2>
+                    <p class="contact-text">Receive exclusive invitations, private previews, and first access to limited collections.</p>
+                </div>
+                <div class="contact-right">
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" class="form-input" required>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" class="form-input" required>
+                            <div class="input-line"></div>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <span>Request Access</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="form-note">By subscribing, you agree to our Privacy Policy & Terms of Service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">VQUINT</div>
+                    <p class="footer-tagline">Defining Modern Luxury Since MMXV</p>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Explore</h5>
+                        <ul>
+                            <li><a href="#">Collections</a></li>
+                            <li><a href="#">New Arrivals</a></li>
+                            <li><a href="#">Bespoke</a></li>
+                            <li><a href="#">Gift Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Maison</h5>
+                        <ul>
+                            <li><a href="#">Our Story</a></li>
+                            <li><a href="#">Atelier</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Connect</h5>
+                        <ul>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Pinterest</a></li>
+                            <li><a href="#">LinkedIn</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-line"></div>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 VQUINT. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
